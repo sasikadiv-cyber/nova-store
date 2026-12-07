@@ -66,9 +66,9 @@ npm run lint       # eslint
 
 The schema and demo data are created from `supabase-setup.sql`, which provisions
 every table the store needs. `drizzle.config.json` holds the connection settings;
-`npm run` scripts and the full Supabase walkthrough live in
-**[README_SINHALA.md](./README_SINHALA.md)** (written in Sinhala, with the
-step-by-step production deploy).
+the complete Supabase walkthrough lives in
+**[SETUP.md](./SETUP.md)** — the full Supabase deployment walkthrough (Sinhala +
+English), and **[README_SINHALA.md](./README_SINHALA.md)** for the same guide in Sinhala..
 
 ## Environment
 
